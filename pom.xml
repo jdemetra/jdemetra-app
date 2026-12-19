@@ -62,7 +62,7 @@
         <brandingToken>nbdemetra</brandingToken>
         <netbeans.version>RELEASE220</netbeans.version>
         <jdemetra.version>${project.version}</jdemetra.version>
-        <heylogs.version>0.19.1</heylogs.version>
+        <heylogs.version>0.20.0</heylogs.version>
     </properties>
 
     <dependencyManagement>
